@@ -1,7 +1,9 @@
 Welcome to the TEST wiki!
 
 # LMS
-- [LMS](#lms)
+
+- [LMS](#LMS)
+
 ---
 
 ## 진행 상황
