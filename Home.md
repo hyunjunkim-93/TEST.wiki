@@ -1,11 +1,7 @@
 Welcome to the TEST wiki!
 
-# Table of Contents
-
-- LMS(#lms)
-
 # LMS
-
+- [LMS](#lms)
 ---
 
 ## 진행 상황
